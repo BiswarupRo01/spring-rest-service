@@ -21,7 +21,7 @@ public class EmployeeServiceImpl implements EmployeeService {
     @Override
     @Transactional
     public Employee save(Employee employee) {
-        return employeeDAO.save(new Employee());
+        return employeeDAO.save(employee);
     }
 
     @Override
@@ -38,7 +38,7 @@ public class EmployeeServiceImpl implements EmployeeService {
     }
 
     @Override
-    @Transactional
+    @Transactional                                                              
     public void deleteById(int id) {
 
         employeeDAO.deleteById(id);
